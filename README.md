@@ -2,7 +2,7 @@
 
 A triple-modality AI pipeline that assesses the coherence between verbal sentiment and facial expressions to detect emotional alignment or discrepancies (such as sarcasm). Built on the **MELD** (*Multimodal Multi-Party Dataset for Emotion Recognition in Conversation*) featuring dialogues from the TV series *Friends*.
 
-📄 **Technical Report:** See [`Decoding_Sincerity-(Paper).pdf`](./Decoding_Sincerity-(Paper).pdf) for full methodology, confusion matrix analysis, and future work (e.g., transitioning to feature-level fusion).
+**Technical Report:** See [`Decoding_Sincerity-(Paper).pdf`](./Decoding_Sincerity-(Paper).pdf) for full methodology, confusion matrix analysis, and future work (e.g., transitioning to feature-level fusion).
 
 ---
 
